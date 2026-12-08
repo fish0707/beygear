@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796648384,
+  "generated_at": 1796698513,
   "products": [
     {
       "at_or_below_list_price": true,
@@ -865,10 +865,26 @@
           "status": "ON_SALE",
           "stock": 7,
           "url": "https://www.eslite.com/product/10042014802683232220002"
+        },
+        {
+          "available": false,
+          "is_original_price": true,
+          "item_id": "10042014802683232220002",
+          "name": "BEYBLADE X戰鬥陀螺/ BX-37/ 雙重極限衝擊戰鬥盤豪華組",
+          "observed_at": 1796698508,
+          "old_price": 2750,
+          "old_status": "ON_SALE",
+          "original_price": 2750,
+          "platform": "eslite",
+          "price": 2750,
+          "product_key": "BX-37",
+          "status": "SOLD_OUT",
+          "stock": 0,
+          "url": "https://www.eslite.com/product/10042014802683232220002"
         }
       ],
       "in_stock_anywhere": true,
-      "last_updated_at": 1796648380,
+      "last_updated_at": 1796698508,
       "list_price": 2750,
       "listings": [
         {
@@ -906,11 +922,11 @@
           "url": "https://www.momoshop.com.tw/product/15737660"
         },
         {
-          "available": true,
+          "available": false,
           "first_seen_at": 1791295493,
           "is_original_price": true,
           "item_id": "10042014802683232220002",
-          "last_updated_at": 1796648380,
+          "last_updated_at": 1796698508,
           "markup_pct": 0.0,
           "name": "BEYBLADE X戰鬥陀螺/ BX-37/ 雙重極限衝擊戰鬥盤豪華組",
           "on_sale_ts": null,
@@ -918,8 +934,8 @@
           "platform": "eslite",
           "price": 2750,
           "product_key": "BX-37",
-          "status": "ON_SALE",
-          "stock": 1,
+          "status": "SOLD_OUT",
+          "stock": 0,
           "url": "https://www.eslite.com/product/10042014802683232220002"
         }
       ],
@@ -3149,7 +3165,7 @@
         }
       ],
       "in_stock_anywhere": true,
-      "last_updated_at": 1796648380,
+      "last_updated_at": 1796698508,
       "list_price": 1995,
       "listings": [
         {
@@ -3191,7 +3207,7 @@
           "first_seen_at": 1793175080,
           "is_original_price": true,
           "item_id": "10042014802683118316003",
-          "last_updated_at": 1796648380,
+          "last_updated_at": 1796698508,
           "markup_pct": -5.4,
           "name": "BEYBLADE X戰鬥陀螺/ CX-16/ 極限衝擊對戰組/ C",
           "on_sale_ts": null,
@@ -6899,7 +6915,7 @@
         }
       ],
       "in_stock_anywhere": false,
-      "last_updated_at": 1796648380,
+      "last_updated_at": 1796698509,
       "list_price": 350,
       "listings": [
         {
@@ -6907,7 +6923,7 @@
           "first_seen_at": 1786615175,
           "is_original_price": true,
           "item_id": "1001113692682216603008",
-          "last_updated_at": 1796648380,
+          "last_updated_at": 1796698509,
           "markup_pct": -21.1,
           "name": "戰鬥紙陀螺: 核心增強! 更神奇的旋轉力! (最終進化版/附限定版特別花紋色紙)",
           "on_sale_ts": null,
@@ -7191,7 +7207,7 @@
         }
       ],
       "in_stock_anywhere": false,
-      "last_updated_at": 1796648380,
+      "last_updated_at": 1796698509,
       "list_price": 350,
       "listings": [
         {
@@ -7199,7 +7215,7 @@
           "first_seen_at": 1786615175,
           "is_original_price": true,
           "item_id": "10012011762682482635000",
-          "last_updated_at": 1796648380,
+          "last_updated_at": 1796698509,
           "markup_pct": -21.1,
           "name": "戰鬥紙陀螺全新世代: 酷炫外型, 華麗變身! (附限定版特別花紋色紙)",
           "on_sale_ts": null,
@@ -7483,7 +7499,7 @@
         }
       ],
       "in_stock_anywhere": true,
-      "last_updated_at": 1796648380,
+      "last_updated_at": 1796698509,
       "list_price": 350,
       "listings": [
         {
@@ -7491,7 +7507,7 @@
           "first_seen_at": 1786615175,
           "is_original_price": true,
           "item_id": "10012011762682898913006",
-          "last_updated_at": 1796648380,
+          "last_updated_at": 1796698509,
           "markup_pct": -21.1,
           "name": "戰鬥紙陀螺: 創新設計, 更簡單卻超強! (最新入門款)",
           "on_sale_ts": null,
@@ -7532,10 +7548,26 @@
           "status": "ANNOUNCED",
           "stock": 0,
           "url": "https://www.eslite.com/product/10012150962682602551005"
+        },
+        {
+          "available": false,
+          "is_original_price": true,
+          "item_id": "10012150962682602551005",
+          "name": "戰鬥陀螺X 1",
+          "observed_at": 1796698509,
+          "old_price": 152,
+          "old_status": "ANNOUNCED",
+          "original_price": 160,
+          "platform": "eslite",
+          "price": 136,
+          "product_key": "eslite-10012150962682602551005",
+          "status": "ANNOUNCED",
+          "stock": 0,
+          "url": "https://www.eslite.com/product/10012150962682602551005"
         }
       ],
       "in_stock_anywhere": false,
-      "last_updated_at": 1796648380,
+      "last_updated_at": 1796698509,
       "list_price": 160,
       "listings": [
         {
@@ -7543,20 +7575,20 @@
           "first_seen_at": 1786615175,
           "is_original_price": true,
           "item_id": "10012150962682602551005",
-          "last_updated_at": 1796648380,
-          "markup_pct": -5.0,
+          "last_updated_at": 1796698509,
+          "markup_pct": -15.0,
           "name": "戰鬥陀螺X 1",
           "on_sale_ts": null,
           "original_price": 160,
           "platform": "eslite",
-          "price": 152,
+          "price": 136,
           "product_key": "eslite-10012150962682602551005",
           "status": "ANNOUNCED",
           "stock": 0,
           "url": "https://www.eslite.com/product/10012150962682602551005"
         }
       ],
-      "lowest_price": 152,
+      "lowest_price": 136,
       "msrp": null,
       "name": "戰鬥陀螺X 1",
       "platforms": [
@@ -7648,10 +7680,26 @@
           "status": "SOLD_OUT",
           "stock": 0,
           "url": "https://www.eslite.com/product/10012150962682803222001"
+        },
+        {
+          "available": false,
+          "is_original_price": true,
+          "item_id": "10012150962682803222001",
+          "name": "戰鬥陀螺X 2",
+          "observed_at": 1796698509,
+          "old_price": 133,
+          "old_status": "SOLD_OUT",
+          "original_price": 140,
+          "platform": "eslite",
+          "price": 119,
+          "product_key": "eslite-10012150962682803222001",
+          "status": "SOLD_OUT",
+          "stock": 0,
+          "url": "https://www.eslite.com/product/10012150962682803222001"
         }
       ],
       "in_stock_anywhere": false,
-      "last_updated_at": 1796648380,
+      "last_updated_at": 1796698509,
       "list_price": 140,
       "listings": [
         {
@@ -7659,20 +7707,20 @@
           "first_seen_at": 1786615175,
           "is_original_price": true,
           "item_id": "10012150962682803222001",
-          "last_updated_at": 1796648380,
-          "markup_pct": -5.0,
+          "last_updated_at": 1796698509,
+          "markup_pct": -15.0,
           "name": "戰鬥陀螺X 2",
           "on_sale_ts": null,
           "original_price": 140,
           "platform": "eslite",
-          "price": 133,
+          "price": 119,
           "product_key": "eslite-10012150962682803222001",
           "status": "SOLD_OUT",
           "stock": 0,
           "url": "https://www.eslite.com/product/10012150962682803222001"
         }
       ],
-      "lowest_price": 133,
+      "lowest_price": 119,
       "msrp": null,
       "name": "戰鬥陀螺X 2",
       "platforms": [
@@ -7876,10 +7924,26 @@
           "status": "SOLD_OUT",
           "stock": 0,
           "url": "https://www.eslite.com/product/10012150962683217801004"
+        },
+        {
+          "available": false,
+          "is_original_price": true,
+          "item_id": "10012150962683217801004",
+          "name": "戰鬥陀螺X 3",
+          "observed_at": 1796698508,
+          "old_price": 133,
+          "old_status": "SOLD_OUT",
+          "original_price": 140,
+          "platform": "eslite",
+          "price": 119,
+          "product_key": "eslite-10012150962683217801004",
+          "status": "SOLD_OUT",
+          "stock": 0,
+          "url": "https://www.eslite.com/product/10012150962683217801004"
         }
       ],
       "in_stock_anywhere": false,
-      "last_updated_at": 1796648380,
+      "last_updated_at": 1796698508,
       "list_price": 140,
       "listings": [
         {
@@ -7887,20 +7951,20 @@
           "first_seen_at": 1788189761,
           "is_original_price": true,
           "item_id": "10012150962683217801004",
-          "last_updated_at": 1796648380,
-          "markup_pct": -5.0,
+          "last_updated_at": 1796698508,
+          "markup_pct": -15.0,
           "name": "戰鬥陀螺X 3",
           "on_sale_ts": null,
           "original_price": 140,
           "platform": "eslite",
-          "price": 133,
+          "price": 119,
           "product_key": "eslite-10012150962683217801004",
           "status": "SOLD_OUT",
           "stock": 0,
           "url": "https://www.eslite.com/product/10012150962683217801004"
         }
       ],
-      "lowest_price": 133,
+      "lowest_price": 119,
       "msrp": null,
       "name": "戰鬥陀螺X 3",
       "platforms": [
@@ -7960,10 +8024,26 @@
           "status": "SOLD_OUT",
           "stock": 0,
           "url": "https://www.eslite.com/product/10012150962683217802001"
+        },
+        {
+          "available": false,
+          "is_original_price": true,
+          "item_id": "10012150962683217802001",
+          "name": "戰鬥陀螺X 3 (首刷限定版)",
+          "observed_at": 1796698508,
+          "old_price": 220,
+          "old_status": "SOLD_OUT",
+          "original_price": 220,
+          "platform": "eslite",
+          "price": 187,
+          "product_key": "eslite-10012150962683217802001",
+          "status": "SOLD_OUT",
+          "stock": 0,
+          "url": "https://www.eslite.com/product/10012150962683217802001"
         }
       ],
       "in_stock_anywhere": false,
-      "last_updated_at": 1796648380,
+      "last_updated_at": 1796698508,
       "list_price": 220,
       "listings": [
         {
@@ -7971,20 +8051,20 @@
           "first_seen_at": 1788189761,
           "is_original_price": true,
           "item_id": "10012150962683217802001",
-          "last_updated_at": 1796648380,
-          "markup_pct": 0.0,
+          "last_updated_at": 1796698508,
+          "markup_pct": -15.0,
           "name": "戰鬥陀螺X 3 (首刷限定版)",
           "on_sale_ts": null,
           "original_price": 220,
           "platform": "eslite",
-          "price": 220,
+          "price": 187,
           "product_key": "eslite-10012150962683217802001",
           "status": "SOLD_OUT",
           "stock": 0,
           "url": "https://www.eslite.com/product/10012150962683217802001"
         }
       ],
-      "lowest_price": 220,
+      "lowest_price": 187,
       "msrp": null,
       "name": "戰鬥陀螺X 3 (首刷限定版)",
       "platforms": [
@@ -8015,7 +8095,7 @@
         }
       ],
       "in_stock_anywhere": false,
-      "last_updated_at": 1796648380,
+      "last_updated_at": 1796698508,
       "list_price": 270,
       "listings": [
         {
@@ -8023,7 +8103,7 @@
           "first_seen_at": 1786615175,
           "is_original_price": true,
           "item_id": "10022136782682592487001",
-          "last_updated_at": 1796648380,
+          "last_updated_at": 1796698508,
           "markup_pct": -10.0,
           "name": "コロコロコミック (8月/2024/附戰鬥陀螺紙製收納盒&卡片&漫畫別冊)",
           "on_sale_ts": null,
@@ -8067,7 +8147,7 @@
         }
       ],
       "in_stock_anywhere": false,
-      "last_updated_at": 1796648380,
+      "last_updated_at": 1796698508,
       "list_price": 573,
       "listings": [
         {
@@ -8075,7 +8155,7 @@
           "first_seen_at": 1786615175,
           "is_original_price": true,
           "item_id": "10022136782682635259008",
-          "last_updated_at": 1796648380,
+          "last_updated_at": 1796698508,
           "markup_pct": -10.1,
           "name": "コロコロイチバン! (11月/2024/附星之卡比徽章&寶可夢FRIENDA卡&決鬥大師集卡片&戰鬥陀螺貼紙&寶可夢別冊",
           "on_sale_ts": null,
@@ -8119,7 +8199,7 @@
         }
       ],
       "in_stock_anywhere": false,
-      "last_updated_at": 1796648380,
+      "last_updated_at": 1796698509,
       "list_price": 841,
       "listings": [
         {
@@ -8127,7 +8207,7 @@
           "first_seen_at": 1786615175,
           "is_original_price": true,
           "item_id": "10022136782682848095004",
-          "last_updated_at": 1796648380,
+          "last_updated_at": 1796698509,
           "markup_pct": -10.1,
           "name": "BEYBLADEX必勝XTRAガイド (附附錄組)",
           "on_sale_ts": null,
@@ -8171,7 +8251,7 @@
         }
       ],
       "in_stock_anywhere": false,
-      "last_updated_at": 1796648380,
+      "last_updated_at": 1796698508,
       "list_price": 535,
       "listings": [
         {
@@ -8179,7 +8259,7 @@
           "first_seen_at": 1786615175,
           "is_original_price": true,
           "item_id": "10022136782682848098005",
-          "last_updated_at": 1796648380,
+          "last_updated_at": 1796698508,
           "markup_pct": -10.1,
           "name": "コロコロイチバン! (5月/2025/附戰鬥陀螺紙製收納盒&星之卡比月曆&別冊&海報)",
           "on_sale_ts": null,
@@ -8223,7 +8303,7 @@
         }
       ],
       "in_stock_anywhere": false,
-      "last_updated_at": 1796648380,
+      "last_updated_at": 1796698508,
       "list_price": 888,
       "listings": [
         {
@@ -8231,7 +8311,7 @@
           "first_seen_at": 1786615175,
           "is_original_price": true,
           "item_id": "10022136782683093780004",
-          "last_updated_at": 1796648380,
+          "last_updated_at": 1796698508,
           "markup_pct": -10.0,
           "name": "BEYBLADE X 必勝XTRAガイド (2026/附陀螺)",
           "on_sale_ts": null,
@@ -8275,7 +8355,7 @@
         }
       ],
       "in_stock_anywhere": false,
-      "last_updated_at": 1796648380,
+      "last_updated_at": 1796698508,
       "list_price": 600,
       "listings": [
         {
@@ -8283,7 +8363,7 @@
           "first_seen_at": 1786615175,
           "is_original_price": true,
           "item_id": "10022136782683125336001",
-          "last_updated_at": 1796648380,
+          "last_updated_at": 1796698508,
           "markup_pct": -10.0,
           "name": "コロコロイチバン! (6月/7月/合併号/2026/附名偵探柯南別冊&小報&戰鬥陀螺紙製收納盒&支援寶可夢劵)",
           "on_sale_ts": null,
@@ -8587,7 +8667,7 @@
         }
       ],
       "in_stock_anywhere": false,
-      "last_updated_at": 1796648380,
+      "last_updated_at": 1796698509,
       "list_price": 300,
       "listings": [
         {
@@ -8595,7 +8675,7 @@
           "first_seen_at": 1786615175,
           "is_original_price": true,
           "item_id": "1003276712835110",
-          "last_updated_at": 1796648380,
+          "last_updated_at": 1796698509,
           "markup_pct": -21.0,
           "name": "數感小學冒險系列 2: 旋風戰鬥陀螺的祕密",
           "on_sale_ts": null,
@@ -8751,7 +8831,7 @@
         }
       ],
       "in_stock_anywhere": true,
-      "last_updated_at": 1796648380,
+      "last_updated_at": 1796698508,
       "list_price": 1211,
       "listings": [
         {
@@ -8759,7 +8839,7 @@
           "first_seen_at": 1786615175,
           "is_original_price": true,
           "item_id": "1004502042682301099006",
-          "last_updated_at": 1796648380,
+          "last_updated_at": 1796698508,
           "markup_pct": 0.0,
           "name": "CRAZE 戳戳樂降臨曆(戰鬥陀螺-22)41512",
           "on_sale_ts": null,
@@ -9091,7 +9171,7 @@
         }
       ],
       "in_stock_anywhere": true,
-      "last_updated_at": 1796648380,
+      "last_updated_at": 1796698508,
       "list_price": 210,
       "listings": [
         {
@@ -9099,7 +9179,7 @@
           "first_seen_at": 1786615175,
           "is_original_price": true,
           "item_id": "10072302132682750025007",
-          "last_updated_at": 1796648380,
+          "last_updated_at": 1796698508,
           "markup_pct": -15.2,
           "name": "數感小學冒險系列2：旋風戰鬥陀螺的祕密 (電子書)",
           "on_sale_ts": null,
@@ -9143,7 +9223,7 @@
         }
       ],
       "in_stock_anywhere": true,
-      "last_updated_at": 1796648380,
+      "last_updated_at": 1796698508,
       "list_price": 120,
       "listings": [
         {
@@ -9151,7 +9231,7 @@
           "first_seen_at": 1786615175,
           "is_original_price": true,
           "item_id": "10072302132682984807004",
-          "last_updated_at": 1796648380,
+          "last_updated_at": 1796698508,
           "markup_pct": 0.0,
           "name": "戰鬥陀螺X (1) (電子書)",
           "on_sale_ts": null,
@@ -9195,7 +9275,7 @@
         }
       ],
       "in_stock_anywhere": true,
-      "last_updated_at": 1796648380,
+      "last_updated_at": 1796698508,
       "list_price": 105,
       "listings": [
         {
@@ -9203,7 +9283,7 @@
           "first_seen_at": 1786615175,
           "is_original_price": true,
           "item_id": "10072302132682984908008",
-          "last_updated_at": 1796648380,
+          "last_updated_at": 1796698508,
           "markup_pct": 0.0,
           "name": "戰鬥陀螺X (2) (電子書)",
           "on_sale_ts": null,
